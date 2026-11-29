@@ -34,7 +34,7 @@ Client and company work lives on separate accounts:
   - **[zoerealtyuae.com](https://zoerealtyuae.com)** — Next.js + Sanity
   - **[cannes2026.cognitiv.ai](https://cannes2026.cognitiv.ai)** — Next.js site
   - ...and many more
-- **[@shehzar-abbasi-SG](https://github.com/shehzar-abbasi-SG)** — Union AI, agentic AI mobile app (2025) — 500+ contributions.
+- **[@shehzar-abbasi-SG]([https://github.com/shehzar-abbasi-SG](https://github.com/shehzar-abbasi-SG?tab=overview&from=2025-12-01&to=2025-12-31))** — Union AI, agentic AI mobile app (2025) — 500+ contributions.
 
 ---
 
